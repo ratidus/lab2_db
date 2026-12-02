@@ -3,7 +3,7 @@
 **Дисципліна:** Бази даних і засоби управління  
 **Студент:** Кученьов Ілля Дмитрович, група КВ-42  
 **Варіант:** 9 (`B-tree, BRIN`; тригер `BEFORE DELETE, UPDATE`)  
-**Посилання на звіт у Google Docs:** [Додайте посилання після завантаження звіту в Google Drive]
+**Посилання на звіт у Google Docs:** (https://docs.google.com/document/d/1Jk3Wmzgjobddha1Yrd8ySoQ2lzTABbtE/edit?usp=sharing&ouid=110918865181166170565&rtpof=true&sd=true)
 
 ## Короткий опис завдання
 
