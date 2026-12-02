@@ -150,9 +150,12 @@ class Controller:
         self.view.show_message("3. Згенерувати вакансії (vacancies)")
         self.view.show_message("4. Згенерувати резюме (resumes)")
         self.view.show_message("5. Згенерувати відгуки (applications)")
-        self.view.show_message("6. Згенерувати повний набір (включно зі 100 000 записів)")
+        self.view.show_message("6. Перегенерувати повний набір з нуля (очищення старих + 100 000 записів)")
+        self.view.show_message("7. Очистити згенеровані дані (залишити тільки базові записи з ЛР №1)")
         sub = input("Ваш вибір: ").strip()
-        if sub in ("1", "2", "3", "4", "5", "6"):
+        if sub == "7":
+            self._display_change(self.model.reset_generated_data())
+        elif sub in ("1", "2", "3", "4", "5", "6"):
             count = self.view.get_int("Введіть кількість записів для генерації [100000]: ", default=100000)
             if sub == "1":
                 self._display_change(self.model.generate_companies(count))
@@ -165,6 +168,7 @@ class Controller:
             elif sub == "5":
                 self._display_change(self.model.generate_applications(count))
             elif sub == "6":
+                self._display_change(self.model.reset_generated_data())
                 self._display_change(self.model.generate_companies(max(1000, count // 100)))
                 self._display_change(self.model.generate_candidates(max(5000, count // 20)))
                 self._display_change(self.model.generate_vacancies(count))
